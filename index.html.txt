@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portugal Advogados</title>
+</head>
+<body style="margin:0; font-family:Arial, sans-serif; background-color:#f9fafb; color:#1f2937;">
+
+  <!-- Header -->
+  <header style="background-color:#fff; box-shadow:0 1px 3px rgba(0,0,0,0.1); padding:24px; display:flex; justify-content:space-between; align-items:center;">
+    <h1 style="font-size:24px; font-weight:bold; color:#1e40af;">Portugal Advogados</h1>
+    <nav>
+      <a href="#areas" style="margin-right:16px; text-decoration:none; color:#1f2937;">Áreas</a>
+      <a href="#sobre" style="margin-right:16px; text-decoration:none; color:#1f2937;">Quem Somos</a>
+      <a href="#artigos" style="margin-right:16px; text-decoration:none; color:#1f2937;">Artigos</a>
+      <a href="#contato" style="text-decoration:none; color:#1f2937;">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section style="background-color:#1e40af; color:#fff; text-align:center; padding:80px 20px;">
+    <h2 style="font-size:36px; font-weight:bold; margin-bottom:16px;">Defendendo os seus direitos com ética e dedicação</h2>
+    <p style="margin-bottom:24px; font-size:18px;">Atuação em Direito Civil, Trabalhista, Empresarial e de Família</p>
+    <a href="#contato" style="background-color:#fff; color:#1e40af; padding:12px 24px; border-radius:24px; font-weight:bold; text-decoration:none; box-shadow:0 2px 4px rgba(0,0,0,0.2);">Marcar Consulta</a>
+  </section>
+
+  <!-- Áreas de atuação -->
+  <section id="areas" style="padding:64px 20px; max-width:1200px; margin:0 auto;">
+    <h3 style="font-size:28px; font-weight:bold; text-align:center; margin-bottom:40px;">Áreas de Atuação</h3>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:32px;">
+      <div style="background-color:#fff; padding:24px; text-align:center; border-radius:16px; box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        <h4 style="font-weight:600; font-size:20px; color:#1e40af; margin-bottom:12px;">Direito Civil</h4>
+        <p>Contratos, responsabilidade civil, reparações.</p>
+      </div>
+      <div style="background-color:#fff; padding:24px; text-align:center; border-radius:16px; box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        <h4 style="font-weight:600; font-size:20px; color:#1e40af; margin-bottom:12px;">Direito Trabalhista</h4>
+        <p>Questões de vínculo, demissões, assédio moral.</p>
+      </div>
+      <div style="background-color:#fff; padding:24px; text-align:center; border-radius:16px; box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        <h4 style="font-weight:600; font-size:20px; color:#1e40af; margin-bottom:12px;">Direito Empresarial</h4>
+        <p>Consultoria para empresas, societário, contratos comerciais.</p>
+      </div>
+      <div style="background-color:#fff; padding:24px; text-align:center; border-radius:16px; box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        <h4 style="font-weight:600; font-size:20px; color:#1e40af; margin-bottom:12px;">Direito de Família</h4>
+        <p>Divórcios, pensão, guarda de menores.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quem somos -->
+  <section id="sobre" style="background-color:#f3f4f6; padding:64px 20px; text-align:center;">
+    <h3 style="font-size:28px; font-weight:bold; margin-bottom:24px;">Quem Somos</h3>
+    <p style="max-width:800px; margin:0 auto; font-size:18px;">
+      Somos uma equipa de advogados dedicados, com experiência comprovada em diversas áreas do Direito.
+      A nossa missão é oferecer soluções jurídicas eficazes, com ética e transparência.
+    </p>
+  </section>
+
+  <!-- Artigos -->
+  <section id="artigos" style="padding:64px 20px; max-width:1000px; margin:0 auto;">
+    <h3 style="font-size:28px; font-weight:bold; text-align:center; margin-bottom:40px;">Artigos Recentes</h3>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:32px;">
+      <div style="background-color:#fff; padding:24px; border-radius:16px; box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        <h4 style="font-weight:600; font-size:18px; margin-bottom:8px;">Título do Artigo 1</h4>
+        <p style="font-size:14px; color:#4b5563; margin-bottom:16px;">Pequena introdução ao artigo jurídico para gerar interesse e credibilidade.</p>
+        <a href="#" style="color:#2563eb; font-weight:600; text-decoration:none;">Ler mais</a>
+      </div>
+      <div style="background-color:#fff; padding:24px; border-radius:16px; box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        <h4 style="font-weight:600; font-size:18px; margin-bottom:8px;">Título do Artigo 2</h4>
+        <p style="font-size:14px; color:#4b5563; margin-bottom:16px;">Pequena introdução ao artigo jurídico para gerar interesse e credibilidade.</p>
+        <a href="#" style="color:#2563eb; font-weight:600; text-decoration:none;">Ler mais</a>
+      </div>
+      <div style="background-color:#fff; padding:24px; border-radius:16px; box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        <h4 style="font-weight:600; font-size:18px; margin-bottom:8px;">Título do Artigo 3</h4>
+        <p style="font-size:14px; color:#4b5563; margin-bottom:16px;">Pequena introdução ao artigo jurídico para gerar interesse e credibilidade.</p>
+        <a href="#" style="color:#2563eb; font-weight:600; text-decoration:none;">Ler mais</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" style="background-color:#1e40af; color:#fff; padding:64px 20px; text-align:center;">
+    <h3 style="font-size:28px; font-weight:bold; margin-bottom:24px;">Entre em Contacto</h3>
+    <p style="margin-bottom:24px;">Agende uma consulta ou envie-nos a sua questão.</p>
+    <a href="https://wa.me/351900000000" style="background-color:#fff; color:#1e40af; padding:12px 24px; border-radius:24px; font-weight:bold; text-decoration:none; box-shadow:0 2px 4px rgba(0,0,0,0.2);">Falar no WhatsApp</a>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color:#111827; color:#9ca3af; text-align:center; padding:24px; font-size:14px;">
+    © 2025 Portugal Advogados. Todos os direitos reservados. | OAB/PT 00000
+  </footer>
+
+</body>
+</html>
